@@ -1,0 +1,9 @@
+.DS_Store
+.env*
+out/
+cache/
+broadcast/
+
+# Tied to the private site: writes its settings files.
+script/deploy.sh
+verify-mainnet.json
